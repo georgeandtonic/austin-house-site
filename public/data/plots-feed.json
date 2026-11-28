@@ -69329,7 +69329,16 @@
       "firstSeen": "2026-08-26",
       "lat": 29.976699829101562,
       "lng": -99.20906066894531
+    },
+    {
+      "url": "https://www.har.com/homedetail/0-twin-oaks-trl-dripping-springs-tx-78620/14525652",
+      "source": "har",
+      "address": "TBD Twin Oaks Trl, Dripping Springs, TX 78620",
+      "county": "hays",
+      "price": 599000,
+      "acres": 8.08,
+      "firstSeen": "2026-11-28"
     }
   ],
-  "count": 6263
+  "count": 6264
 }
