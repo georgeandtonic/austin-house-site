@@ -69122,6 +69122,103 @@
       "firstSeen": "2026-11-27"
     },
     {
+      "url": "https://www.landwatch.com/hays-county-texas-undeveloped-land-for-sale/pid/427354762",
+      "source": "landwatch",
+      "address": "249 Grande Street lot: 4-A, Driftwood, TX, 78619",
+      "county": "hays",
+      "price": 430000,
+      "acres": 3,
+      "lat": 30.070145,
+      "lng": -97.992493,
+      "firstSeen": "2026-09-20"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1302-Whispering-Water-43-Spring-Branch-TX-78070/466823378_zpid/",
+      "source": "zillow",
+      "address": "1302 Whispering Water LOT 43, Spring Branch, TX 78070",
+      "county": "comal",
+      "price": 340000,
+      "acres": 1.05,
+      "lat": 29.860477,
+      "lng": -98.41432,
+      "firstSeen": "2026-11-27"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/260-Fawn-Ln-127-Spring-Branch-TX-78070/466823391_zpid/",
+      "source": "zillow",
+      "address": "260 Fawn LN LOT 127, Spring Branch, TX 78070",
+      "county": "comal",
+      "price": 235000,
+      "acres": 4.49,
+      "lat": 29.860594,
+      "lng": -98.418465,
+      "firstSeen": "2026-11-27"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/2542-George-Pass-48-Canyon-Lake-TX-78133/344621054_zpid/",
+      "source": "zillow",
+      "address": "2542 GEORGE PASS LOT 48, Canyon Lake, TX 78133",
+      "county": "comal",
+      "price": 205000,
+      "acres": 1,
+      "lat": 29.91824,
+      "lng": -98.2495,
+      "firstSeen": "2026-11-27"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1161-Brads-Flight-42-Canyon-Lake-TX-78133/447375898_zpid/",
+      "source": "zillow",
+      "address": "1161 Brads Flight LOT 42, Canyon Lake, TX 78133",
+      "county": "comal",
+      "price": 215000,
+      "acres": 1.24,
+      "lat": 29.917435,
+      "lng": -98.2498,
+      "firstSeen": "2026-11-27"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/13-Hawkeye-Ln-13-Boerne-TX-78006/466823522_zpid/",
+      "source": "zillow",
+      "address": "LOT 13 HAWKEYE LN LOT 13, Boerne, TX 78006",
+      "county": "kendall",
+      "price": 649000,
+      "acres": 3.81,
+      "lat": 29.826788,
+      "lng": -98.59232,
+      "firstSeen": "2026-11-27"
+    },
+    {
+      "url": "https://www.landwatch.com/kerr-county-texas-undeveloped-land-for-sale/pid/427001390",
+      "source": "landwatch",
+      "address": "191 River Valley Road South, Ingram, TX, 78025",
+      "county": "kerr",
+      "price": 375000,
+      "acres": 18,
+      "lat": 30.062192916870117,
+      "lng": -99.25946807861328,
+      "firstSeen": "2026-08-24"
+    },
+    {
+      "url": "https://www.compass.com/homedetails/210-Mai-Rd-Kerrville-TX-78028/3KMYI_pid/",
+      "source": "compass",
+      "address": "210 Mai Rd, TX, 78028",
+      "county": "kerr",
+      "price": 315000,
+      "acres": 9.47,
+      "firstSeen": "2026-08-26",
+      "lat": 29.976699829101562,
+      "lng": -99.20906066894531
+    },
+    {
+      "url": "https://www.har.com/homedetail/0-twin-oaks-trl-dripping-springs-tx-78620/14525652",
+      "source": "har",
+      "address": "TBD Twin Oaks Trl, Dripping Springs, TX 78620",
+      "county": "hays",
+      "price": 599000,
+      "acres": 8.08,
+      "firstSeen": "2026-11-28"
+    },
+    {
       "url": "https://www.redfin.com/TX/Jonestown/18825-Hidden-Ridge-Pl-78645/home/34247373",
       "source": "redfin",
       "address": "18825 Hidden Ridge Pl, Jonestown, TX 78645",
@@ -69133,6 +69230,17 @@
       "firstSeen": "2026-08-28"
     },
     {
+      "url": "https://www.zillow.com/homedetails/Twin-Oaks-Trl-Dripping-Springs-TX-78620/250406326_zpid/",
+      "source": "zillow",
+      "address": "Twin Oaks Trl, Dripping Springs, TX 78620",
+      "county": "hays",
+      "price": 599000,
+      "acres": 8.08,
+      "lat": 30.217293,
+      "lng": -98.16374,
+      "firstSeen": "2026-11-28"
+    },
+    {
       "url": "https://www.compass.com/homedetails/415-E-Bartlett-Dr-Buda-TX-78610/1FXEZU_pid/",
       "source": "compass",
       "address": "415 E Bartlett Dr, TX, 78610",
@@ -69142,17 +69250,6 @@
       "firstSeen": "2026-08-24",
       "lat": 30.074625,
       "lng": -97.9121
-    },
-    {
-      "url": "https://www.landwatch.com/hays-county-texas-undeveloped-land-for-sale/pid/427354762",
-      "source": "landwatch",
-      "address": "249 Grande Street lot: 4-A, Driftwood, TX, 78619",
-      "county": "hays",
-      "price": 430000,
-      "acres": 3,
-      "lat": 30.070145,
-      "lng": -97.992493,
-      "firstSeen": "2026-09-20"
     },
     {
       "url": "https://www.compass.com/homedetails/1920-County-Road-130-Hutto-TX-78634/1FNU29_pid/",
@@ -69199,28 +69296,6 @@
       "lng": -98.32023973
     },
     {
-      "url": "https://www.zillow.com/homedetails/1302-Whispering-Water-43-Spring-Branch-TX-78070/466823378_zpid/",
-      "source": "zillow",
-      "address": "1302 Whispering Water LOT 43, Spring Branch, TX 78070",
-      "county": "comal",
-      "price": 340000,
-      "acres": 1.05,
-      "lat": 29.860477,
-      "lng": -98.41432,
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/260-Fawn-Ln-127-Spring-Branch-TX-78070/466823391_zpid/",
-      "source": "zillow",
-      "address": "260 Fawn LN LOT 127, Spring Branch, TX 78070",
-      "county": "comal",
-      "price": 235000,
-      "acres": 4.49,
-      "lat": 29.860594,
-      "lng": -98.418465,
-      "firstSeen": "2026-11-27"
-    },
-    {
       "url": "https://www.compass.com/homedetails/139-Shimmering-Shore-Ct-Spring-Branch-TX-78070/1F10LU_pid/",
       "source": "compass",
       "address": "139 Shimmering Shore Ct, Mystic Shores, TX, 78070",
@@ -69230,28 +69305,6 @@
       "firstSeen": "2026-08-26",
       "lat": 29.920795,
       "lng": -98.29614
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/2542-George-Pass-48-Canyon-Lake-TX-78133/344621054_zpid/",
-      "source": "zillow",
-      "address": "2542 GEORGE PASS LOT 48, Canyon Lake, TX 78133",
-      "county": "comal",
-      "price": 205000,
-      "acres": 1,
-      "lat": 29.91824,
-      "lng": -98.2495,
-      "firstSeen": "2026-11-27"
-    },
-    {
-      "url": "https://www.zillow.com/homedetails/1161-Brads-Flight-42-Canyon-Lake-TX-78133/447375898_zpid/",
-      "source": "zillow",
-      "address": "1161 Brads Flight LOT 42, Canyon Lake, TX 78133",
-      "county": "comal",
-      "price": 215000,
-      "acres": 1.24,
-      "lat": 29.917435,
-      "lng": -98.2498,
-      "firstSeen": "2026-11-27"
     },
     {
       "url": "https://www.landwatch.com/gillespie-county-texas-farms-and-ranches-for-sale/pid/428131232",
@@ -69265,15 +69318,15 @@
       "firstSeen": "2026-09-09"
     },
     {
-      "url": "https://www.zillow.com/homedetails/13-Hawkeye-Ln-13-Boerne-TX-78006/466823522_zpid/",
+      "url": "https://www.zillow.com/homedetails/20-N-Spies-Ridge-Dr-FM-2093-Fredericksburg-TX-78624/447684897_zpid/",
       "source": "zillow",
-      "address": "LOT 13 HAWKEYE LN LOT 13, Boerne, TX 78006",
-      "county": "kendall",
-      "price": 649000,
-      "acres": 3.81,
-      "lat": 29.826788,
-      "lng": -98.59232,
-      "firstSeen": "2026-11-27"
+      "address": "20 N Spies Ridge Dr #Fm-2093, Fredericksburg, TX 78624",
+      "county": "gillespie",
+      "price": 300000,
+      "acres": 4.48,
+      "lat": 30.24512,
+      "lng": -98.99617,
+      "firstSeen": "2026-11-28"
     },
     {
       "url": "https://www.compass.com/homedetails/0-Timbercreek-Rd-Pipe-Creek-TX-78063/403I8_pid/",
@@ -69307,38 +69360,7 @@
       "lat": 30.74704305,
       "lng": -98.74249962,
       "firstSeen": "2026-08-24"
-    },
-    {
-      "url": "https://www.landwatch.com/kerr-county-texas-undeveloped-land-for-sale/pid/427001390",
-      "source": "landwatch",
-      "address": "191 River Valley Road South, Ingram, TX, 78025",
-      "county": "kerr",
-      "price": 375000,
-      "acres": 18,
-      "lat": 30.062192916870117,
-      "lng": -99.25946807861328,
-      "firstSeen": "2026-08-24"
-    },
-    {
-      "url": "https://www.compass.com/homedetails/210-Mai-Rd-Kerrville-TX-78028/3KMYI_pid/",
-      "source": "compass",
-      "address": "210 Mai Rd, TX, 78028",
-      "county": "kerr",
-      "price": 315000,
-      "acres": 9.47,
-      "firstSeen": "2026-08-26",
-      "lat": 29.976699829101562,
-      "lng": -99.20906066894531
-    },
-    {
-      "url": "https://www.har.com/homedetail/0-twin-oaks-trl-dripping-springs-tx-78620/14525652",
-      "source": "har",
-      "address": "TBD Twin Oaks Trl, Dripping Springs, TX 78620",
-      "county": "hays",
-      "price": 599000,
-      "acres": 8.08,
-      "firstSeen": "2026-11-28"
     }
   ],
-  "count": 6264
+  "count": 6266
 }
