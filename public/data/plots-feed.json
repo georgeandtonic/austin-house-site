@@ -69230,17 +69230,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "url": "https://www.compass.com/homedetails/415-E-Bartlett-Dr-Buda-TX-78610/1FXEZU_pid/",
-      "source": "compass",
-      "address": "415 E Bartlett Dr, TX, 78610",
-      "county": "hays",
-      "price": 799000,
-      "acres": 3.61,
-      "firstSeen": "2026-08-24",
-      "lat": 30.074625,
-      "lng": -97.9121
-    },
-    {
       "url": "https://www.compass.com/homedetails/1920-County-Road-130-Hutto-TX-78634/1FNU29_pid/",
       "source": "compass",
       "address": "1920 County Road 130, TX, 78634",
@@ -69360,7 +69349,205 @@
       "lat": 30.062192916870117,
       "lng": -99.25946807861328,
       "firstSeen": "2026-08-24"
+    },
+    {
+      "url": "https://www.compass.com/homedetails/415-E-Bartlett-Dr-Buda-TX-78610/1FXEZU_pid/",
+      "source": "compass",
+      "address": "415 E Bartlett Dr, TX, 78610",
+      "county": "hays",
+      "price": 799000,
+      "acres": 3.61,
+      "firstSeen": "2026-08-24",
+      "lat": 30.074625,
+      "lng": -97.9121
+    },
+    {
+      "url": "https://www.redfin.com/TX/Wimberley/TBD-Carney-Ln-78676/home/182852774",
+      "source": "redfin",
+      "address": "TBD Carney Ln, Wimberley, TX 78676",
+      "county": "hays",
+      "price": 209000,
+      "acres": 2.0099862258953167,
+      "lat": 29.99495682,
+      "lng": -98.11456163,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/San-Marcos/3275-Hilliard-Rd-78666/unit-D/home/101026810",
+      "source": "redfin",
+      "address": "3275 Hilliard Rd Unit D, San Marcos, TX 78666",
+      "county": "hays",
+      "price": 325000,
+      "acres": 5.389990817263545,
+      "lat": 29.951516,
+      "lng": -97.9709419,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Dripping-Springs/TBD-W-Cave-Blvd-78620/home/201215036",
+      "source": "redfin",
+      "address": "TBD West Cave Blvd, Dripping Springs, TX 78620",
+      "county": "hays",
+      "price": 225000,
+      "acres": 1.4569788797061525,
+      "lat": 30.27253854,
+      "lng": -98.05725271,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Austin/268-Kinnikinik-Loop-78737/home/33832026",
+      "source": "redfin",
+      "address": "268 Kinnikinik Lot 11 And 12 Loop, Austin, TX 78737",
+      "county": "hays",
+      "price": 780000,
+      "acres": 3.4899908172635445,
+      "lat": 30.1546928,
+      "lng": -97.9711824,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Austin/13005-Fitzhugh-Rd-78736/home/33763753",
+      "source": "redfin",
+      "address": "13005 D Fitzhugh Rd, Austin, TX 78736",
+      "county": "hays",
+      "price": 899000,
+      "acres": 11.639990817263545,
+      "lat": 30.2269685,
+      "lng": -97.9987219,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/San-Marcos/TBD-Wonder-World-Dr-78666/home/206131429",
+      "source": "redfin",
+      "address": "TBD Wonder World Dr, San Marcos, TX 78666",
+      "county": "hays",
+      "price": 325000,
+      "acres": 1,
+      "lat": 29.84788529,
+      "lng": -97.9448578,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Niederwald/TBD-Schubert-Ln-78640/home/201103718",
+      "source": "redfin",
+      "address": "TBD Schubert Ln, Niederwald, TX 78640",
+      "county": "hays",
+      "price": 480000,
+      "acres": 5,
+      "lat": 30.01899802,
+      "lng": -97.72949264,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/San-Marcos/CR-732-Cr-732-78666/home/199678938",
+      "source": "redfin",
+      "address": "CR 732 Cr 732, San Marcos, TX 78666",
+      "county": "hays",
+      "price": 279050,
+      "acres": 28.32998163452709,
+      "lat": 29.8942825,
+      "lng": -97.9810845,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Kyle/1205-Graef-Rd-78640/unit-B/home/170012430",
+      "source": "redfin",
+      "address": "1205 Graef Rd Unit B, Kyle, TX 78640",
+      "county": "hays",
+      "price": 350000,
+      "acres": 5.1,
+      "lat": 30.0116025,
+      "lng": -97.7575045,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Wimberley/Tract-2-Pump-Station-Rd-78676/home/200844610",
+      "source": "redfin",
+      "address": "Tract 2 Pump Station Rd, Wimberley, TX 78676",
+      "county": "hays",
+      "price": 239900,
+      "acres": 3.53698347107438,
+      "lat": 30.08800602,
+      "lng": -98.19485992,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Driftwood/701-Grande-St-78619/unit-B/home/201259098",
+      "source": "redfin",
+      "address": "701 Grande St Unit B, Driftwood, TX 78619",
+      "county": "hays",
+      "price": 875000,
+      "acres": 10.459986225895317,
+      "lat": 30.073071,
+      "lng": -97.992428,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Austin/TBD-Lots-2-and-3-Ranch-Rd-78745/home/200077590",
+      "source": "redfin",
+      "address": "TBD Lots 2 and 3 Rr-1826 Rd, Austin, TX 78737",
+      "county": "hays",
+      "price": 349000,
+      "acres": 1.936386593204775,
+      "lat": 30.1539146,
+      "lng": -97.97475385,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Dripping-Springs/294-Mae-Pt-78620/home/190726978",
+      "source": "redfin",
+      "address": "294 Mae Pt, Dripping Springs, TX 78620",
+      "county": "hays",
+      "price": 319000,
+      "acres": 1.1599862258953169,
+      "lat": 30.191761,
+      "lng": -98.1273568,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/San-Marcos/301-Rim-Rock-Ranch-Rd-78666/home/33761421",
+      "source": "redfin",
+      "address": "301 Rim Rock Rnch, San Marcos, TX 78666",
+      "county": "hays",
+      "price": 278000,
+      "acres": 5,
+      "lat": 29.9427786,
+      "lng": -98.1141692,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Dripping-Springs/Mirela-Ann-Rd-78620/home/171511267",
+      "source": "redfin",
+      "address": "000 Mirela Ann Rd, Dripping Springs, TX 78620",
+      "county": "hays",
+      "price": 489000,
+      "acres": 2.579981634527089,
+      "lat": 30.255904,
+      "lng": -98.054187,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Austin/TBD-Lot-2-Rr-1826-RD-78737/home/190856904",
+      "source": "redfin",
+      "address": "TBD Lot 2 Rr-1826 Rd, Austin, TX 78737",
+      "county": "hays",
+      "price": 229000,
+      "acres": 1.0419880624426079,
+      "lat": 30.15418421,
+      "lng": -97.9747454,
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Wimberley/Spoke-Hollow-Rd-78676/home/51559320",
+      "source": "redfin",
+      "address": "00 Spoke Hollow Rd, Wimberley, TX 78676",
+      "county": "hays",
+      "price": 400000,
+      "acres": 3.0099862258953167,
+      "lat": 29.96642,
+      "lng": -98.084227,
+      "firstSeen": "2026-11-29"
     }
   ],
-  "count": 6266
+  "count": 6283
 }
