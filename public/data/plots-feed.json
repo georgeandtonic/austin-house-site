@@ -69461,17 +69461,6 @@
       "firstSeen": "2026-11-29"
     },
     {
-      "url": "https://www.compass.com/homedetails/415-E-Bartlett-Dr-Buda-TX-78610/1FXEZU_pid/",
-      "source": "compass",
-      "address": "415 E Bartlett Dr, TX, 78610",
-      "county": "hays",
-      "price": 799000,
-      "acres": 3.61,
-      "firstSeen": "2026-08-24",
-      "lat": 30.074625,
-      "lng": -97.9121
-    },
-    {
       "url": "https://www.landwatch.com/hays-county-texas-undeveloped-land-for-sale/pid/427354762",
       "source": "landwatch",
       "address": "249 Grande Street lot: 4-A, Driftwood, TX, 78619",
@@ -69621,7 +69610,29 @@
       "price": 499000,
       "acres": 2.33,
       "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.redfin.com/TX/Austin/9614-Bronzewood-Dr-78736/home/31718933",
+      "source": "redfin",
+      "address": "9614 Bronzewood Dr, Austin, TX 78736",
+      "county": "travis",
+      "price": 649000,
+      "acres": 2.3189853076216713,
+      "lat": 30.2308538,
+      "lng": -97.9365385,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.compass.com/homedetails/415-E-Bartlett-Dr-Buda-TX-78610/1FXEZU_pid/",
+      "source": "compass",
+      "address": "415 E Bartlett Dr, TX, 78610",
+      "county": "hays",
+      "price": 799000,
+      "acres": 3.61,
+      "firstSeen": "2026-08-24",
+      "lat": 30.074625,
+      "lng": -97.9121
     }
   ],
-  "count": 6291
+  "count": 6292
 }
