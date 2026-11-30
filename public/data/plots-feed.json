@@ -69558,7 +69558,70 @@
       "lat": 30.74704305,
       "lng": -98.74249962,
       "firstSeen": "2026-08-24"
+    },
+    {
+      "url": "https://www.har.com/homedetail/lot-5-saddle-ranch-johnson-city-tx-78636-us/17753303",
+      "source": "har",
+      "address": "Lot 5 Saddle Ranch, Johnson City, TX 78636",
+      "county": "blanco",
+      "price": 599000,
+      "acres": 16.64,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.har.com/homedetail/majestic-hills-dr-blanco-tx-78606/17752856",
+      "source": "har",
+      "address": "Majestic Hills Drive, Blanco, TX 78606",
+      "county": "blanco",
+      "price": 260000,
+      "acres": 5,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.har.com/homedetail/100-e-one-river-point-johnson-city-tx-78636-us/17752071",
+      "source": "har",
+      "address": "100 E One River Point, Johnson City, TX 78636",
+      "county": "blanco",
+      "price": 395000,
+      "acres": 7.6,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.har.com/homedetail/lot-1-sanctuary-ln-blanco-tx-78606-us/17752117",
+      "source": "har",
+      "address": "Lot 1 Sanctuary Ln, Blanco, TX 78606",
+      "county": "blanco",
+      "price": 895000,
+      "acres": 28.938,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.har.com/homedetail/153-one-river-pt-w-johnson-city-tx-78636/8288246",
+      "source": "har",
+      "address": "153 One River Pt W, Johnson City, TX 78636",
+      "county": "blanco",
+      "price": 499900,
+      "acres": 11.36,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.har.com/homedetail/tract-2-lindeman-ln-lot:-2-blanco-tx-78606/17738613",
+      "source": "har",
+      "address": "Tract 2 Lindeman Ln lot: 2, Blanco, TX 78606",
+      "county": "blanco",
+      "price": 685000,
+      "acres": 14.98,
+      "firstSeen": "2026-11-30"
+    },
+    {
+      "url": "https://www.har.com/homedetail/0-old-river-xing-johnson-city-tx-78636/10757728",
+      "source": "har",
+      "address": "0000 Old River Xing, Johnson City, TX 78636",
+      "county": "blanco",
+      "price": 499000,
+      "acres": 2.33,
+      "firstSeen": "2026-11-30"
     }
   ],
-  "count": 6284
+  "count": 6291
 }
